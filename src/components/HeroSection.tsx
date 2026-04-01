@@ -8,7 +8,7 @@ const HeroSection = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-16 lg:gap-24 items-center">
           <AnimatedItem className="order-2 lg:order-1 overflow-hidden">
             <img
-              src={heroImage}
+              src={${import.meta.env.BASE_URL}hero.mp4}
               alt="Panoramic view of the Acropolis of Athens illuminated at dusk, representing our Greek legal heritage"
               className="w-full h-[300px] sm:h-[400px] md:h-[500px] lg:h-[700px] object-cover"
               width={700}
